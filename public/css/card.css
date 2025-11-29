@@ -1,0 +1,47 @@
+th {
+    white-space: nowrap;
+}
+
+.form-group-create {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 60%;
+}
+
+.image-wrap {
+    display: flex;
+    justify-content: center;
+    margin-right: 20px;
+}
+
+.image-show {
+    width: 278.39px;
+    height: 389.31px;
+}
+
+.show-table {
+    table-layout: fixed;
+}
+
+.show-table th {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.show-table td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.show-tr td {
+    padding: 10px;
+    text-align: start;
+    vertical-align: middle;
+}
+
+.show-td-text:hover {
+    font-weight: bold;
+}
